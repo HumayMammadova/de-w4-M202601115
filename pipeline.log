@@ -1,0 +1,153 @@
+2026-12-19 09:40:14,347 | INFO | extract | REQUEST date=2026-11-01 page=1 status=503 attempt=1
+2026-12-19 09:40:14,347 | WARNING | extract | RETRY status=503 date=2026-11-01 page=1 delay=1.23
+2026-12-19 09:40:15,583 | INFO | extract | REQUEST date=2026-11-01 page=1 status=200 attempt=2
+2026-12-19 09:40:15,583 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_1.json items=20
+2026-12-19 09:40:15,584 | INFO | extract | REQUEST date=2026-11-01 page=2 status=429 attempt=1
+2026-12-19 09:40:15,584 | WARNING | extract | RETRY status=429 date=2026-11-01 page=2 delay=2.00
+2026-12-19 09:40:17,586 | INFO | extract | REQUEST date=2026-11-01 page=2 status=200 attempt=2
+2026-12-19 09:40:17,587 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_2.json items=20
+2026-12-19 09:40:17,588 | INFO | extract | REQUEST date=2026-11-01 page=3 status=200 attempt=1
+2026-12-19 09:40:17,589 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_3.json items=20
+2026-12-19 09:40:17,590 | INFO | extract | REQUEST date=2026-11-01 page=4 status=200 attempt=1
+2026-12-19 09:40:17,590 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_4.json items=20
+2026-12-19 09:40:17,591 | INFO | extract | REQUEST date=2026-11-01 page=5 status=429 attempt=1
+2026-12-19 09:40:17,591 | WARNING | extract | RETRY status=429 date=2026-11-01 page=5 delay=2.00
+2026-12-19 09:40:19,594 | INFO | extract | REQUEST date=2026-11-01 page=5 status=200 attempt=2
+2026-12-19 09:40:19,595 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_5.json items=20
+2026-12-19 09:40:19,597 | INFO | extract | REQUEST date=2026-11-01 page=6 status=200 attempt=1
+2026-12-19 09:40:19,597 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_6.json items=20
+2026-12-19 09:40:19,599 | INFO | extract | REQUEST date=2026-11-01 page=7 status=200 attempt=1
+2026-12-19 09:40:19,599 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_7.json items=20
+2026-12-19 09:40:19,600 | INFO | extract | REQUEST date=2026-11-01 page=8 status=200 attempt=1
+2026-12-19 09:40:19,601 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-01/page_8.json items=4
+2026-12-19 09:40:19,601 | INFO | extract | EXTRACT_DONE date=2026-11-01 pages=8 items=144
+2026-12-19 09:40:20,387 | INFO | extract | REQUEST date=2026-11-02 page=1 status=200 attempt=1
+2026-12-19 09:40:20,387 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_1.json items=20
+2026-12-19 09:40:20,389 | INFO | extract | REQUEST date=2026-11-02 page=2 status=200 attempt=1
+2026-12-19 09:40:20,389 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_2.json items=20
+2026-12-19 09:40:20,390 | INFO | extract | REQUEST date=2026-11-02 page=3 status=503 attempt=1
+2026-12-19 09:40:20,390 | WARNING | extract | RETRY status=503 date=2026-11-02 page=3 delay=1.26
+2026-12-19 09:40:21,653 | INFO | extract | REQUEST date=2026-11-02 page=3 status=200 attempt=2
+2026-12-19 09:40:21,653 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_3.json items=20
+2026-12-19 09:40:21,654 | INFO | extract | REQUEST date=2026-11-02 page=4 status=200 attempt=1
+2026-12-19 09:40:21,655 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_4.json items=20
+2026-12-19 09:40:21,656 | INFO | extract | REQUEST date=2026-11-02 page=5 status=200 attempt=1
+2026-12-19 09:40:21,656 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_5.json items=20
+2026-12-19 09:40:21,657 | INFO | extract | REQUEST date=2026-11-02 page=6 status=503 attempt=1
+2026-12-19 09:40:21,657 | WARNING | extract | RETRY status=503 date=2026-11-02 page=6 delay=1.37
+2026-12-19 09:40:23,033 | INFO | extract | REQUEST date=2026-11-02 page=6 status=200 attempt=2
+2026-12-19 09:40:23,034 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_6.json items=20
+2026-12-19 09:40:23,035 | INFO | extract | REQUEST date=2026-11-02 page=7 status=200 attempt=1
+2026-12-19 09:40:23,035 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_7.json items=20
+2026-12-19 09:40:23,037 | INFO | extract | REQUEST date=2026-11-02 page=8 status=200 attempt=1
+2026-12-19 09:40:23,037 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-02/page_8.json items=4
+2026-12-19 09:40:23,037 | INFO | extract | EXTRACT_DONE date=2026-11-02 pages=8 items=144
+2026-12-19 09:40:23,697 | INFO | extract | REQUEST date=2026-11-03 page=1 status=200 attempt=1
+2026-12-19 09:40:23,697 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_1.json items=20
+2026-12-19 09:40:23,699 | INFO | extract | REQUEST date=2026-11-03 page=2 status=200 attempt=1
+2026-12-19 09:40:23,699 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_2.json items=20
+2026-12-19 09:40:23,700 | INFO | extract | REQUEST date=2026-11-03 page=3 status=503 attempt=1
+2026-12-19 09:40:23,700 | WARNING | extract | RETRY status=503 date=2026-11-03 page=3 delay=1.10
+2026-12-19 09:40:24,806 | INFO | extract | REQUEST date=2026-11-03 page=3 status=200 attempt=2
+2026-12-19 09:40:24,807 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_3.json items=20
+2026-12-19 09:40:24,808 | INFO | extract | REQUEST date=2026-11-03 page=4 status=503 attempt=1
+2026-12-19 09:40:24,808 | WARNING | extract | RETRY status=503 date=2026-11-03 page=4 delay=1.23
+2026-12-19 09:40:26,045 | INFO | extract | REQUEST date=2026-11-03 page=4 status=200 attempt=2
+2026-12-19 09:40:26,045 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_4.json items=20
+2026-12-19 09:40:26,047 | INFO | extract | REQUEST date=2026-11-03 page=5 status=200 attempt=1
+2026-12-19 09:40:26,048 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_5.json items=20
+2026-12-19 09:40:26,049 | INFO | extract | REQUEST date=2026-11-03 page=6 status=200 attempt=1
+2026-12-19 09:40:26,049 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_6.json items=20
+2026-12-19 09:40:26,051 | INFO | extract | REQUEST date=2026-11-03 page=7 status=200 attempt=1
+2026-12-19 09:40:26,051 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_7.json items=20
+2026-12-19 09:40:26,053 | INFO | extract | REQUEST date=2026-11-03 page=8 status=200 attempt=1
+2026-12-19 09:40:26,053 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-03/page_8.json items=4
+2026-12-19 09:40:26,053 | INFO | extract | EXTRACT_DONE date=2026-11-03 pages=8 items=144
+2026-12-19 09:40:26,811 | INFO | extract | REQUEST date=2026-11-04 page=1 status=200 attempt=1
+2026-12-19 09:40:26,812 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_1.json items=20
+2026-12-19 09:40:26,813 | INFO | extract | REQUEST date=2026-11-04 page=2 status=429 attempt=1
+2026-12-19 09:40:26,813 | WARNING | extract | RETRY status=429 date=2026-11-04 page=2 delay=2.00
+2026-12-19 09:40:28,815 | INFO | extract | REQUEST date=2026-11-04 page=2 status=503 attempt=2
+2026-12-19 09:40:28,815 | WARNING | extract | RETRY status=503 date=2026-11-04 page=2 delay=2.15
+2026-12-19 09:40:30,968 | INFO | extract | REQUEST date=2026-11-04 page=2 status=200 attempt=3
+2026-12-19 09:40:30,968 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_2.json items=20
+2026-12-19 09:40:30,970 | INFO | extract | REQUEST date=2026-11-04 page=3 status=200 attempt=1
+2026-12-19 09:40:30,970 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_3.json items=20
+2026-12-19 09:40:30,971 | INFO | extract | REQUEST date=2026-11-04 page=4 status=200 attempt=1
+2026-12-19 09:40:30,971 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_4.json items=20
+2026-12-19 09:40:30,972 | INFO | extract | REQUEST date=2026-11-04 page=5 status=200 attempt=1
+2026-12-19 09:40:30,972 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_5.json items=20
+2026-12-19 09:40:30,974 | INFO | extract | REQUEST date=2026-11-04 page=6 status=200 attempt=1
+2026-12-19 09:40:30,974 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_6.json items=20
+2026-12-19 09:40:30,975 | INFO | extract | REQUEST date=2026-11-04 page=7 status=429 attempt=1
+2026-12-19 09:40:30,975 | WARNING | extract | RETRY status=429 date=2026-11-04 page=7 delay=2.00
+2026-12-19 09:40:32,977 | INFO | extract | REQUEST date=2026-11-04 page=7 status=429 attempt=2
+2026-12-19 09:40:32,977 | WARNING | extract | RETRY status=429 date=2026-11-04 page=7 delay=2.00
+2026-12-19 09:40:34,980 | INFO | extract | REQUEST date=2026-11-04 page=7 status=200 attempt=3
+2026-12-19 09:40:34,980 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_7.json items=20
+2026-12-19 09:40:34,982 | INFO | extract | REQUEST date=2026-11-04 page=8 status=200 attempt=1
+2026-12-19 09:40:34,982 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-04/page_8.json items=4
+2026-12-19 09:40:34,982 | INFO | extract | EXTRACT_DONE date=2026-11-04 pages=8 items=144
+2026-12-19 09:40:35,674 | INFO | extract | REQUEST date=2026-11-05 page=1 status=200 attempt=1
+2026-12-19 09:40:35,674 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_1.json items=20
+2026-12-19 09:40:35,675 | INFO | extract | REQUEST date=2026-11-05 page=2 status=200 attempt=1
+2026-12-19 09:40:35,676 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_2.json items=20
+2026-12-19 09:40:35,677 | INFO | extract | REQUEST date=2026-11-05 page=3 status=200 attempt=1
+2026-12-19 09:40:35,677 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_3.json items=20
+2026-12-19 09:40:35,679 | INFO | extract | REQUEST date=2026-11-05 page=4 status=200 attempt=1
+2026-12-19 09:40:35,679 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_4.json items=20
+2026-12-19 09:40:35,680 | INFO | extract | REQUEST date=2026-11-05 page=5 status=200 attempt=1
+2026-12-19 09:40:35,680 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_5.json items=20
+2026-12-19 09:40:35,681 | INFO | extract | REQUEST date=2026-11-05 page=6 status=200 attempt=1
+2026-12-19 09:40:35,682 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_6.json items=20
+2026-12-19 09:40:35,683 | INFO | extract | REQUEST date=2026-11-05 page=7 status=200 attempt=1
+2026-12-19 09:40:35,683 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_7.json items=20
+2026-12-19 09:40:35,684 | INFO | extract | REQUEST date=2026-11-05 page=8 status=200 attempt=1
+2026-12-19 09:40:35,684 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-05/page_8.json items=4
+2026-12-19 09:40:35,684 | INFO | extract | EXTRACT_DONE date=2026-11-05 pages=8 items=144
+2026-12-19 09:40:36,324 | INFO | extract | REQUEST date=2026-11-06 page=1 status=200 attempt=1
+2026-12-19 09:40:36,324 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_1.json items=20
+2026-12-19 09:40:36,325 | INFO | extract | REQUEST date=2026-11-06 page=2 status=503 attempt=1
+2026-12-19 09:40:36,325 | WARNING | extract | RETRY status=503 date=2026-11-06 page=2 delay=1.30
+2026-12-19 09:40:37,627 | INFO | extract | REQUEST date=2026-11-06 page=2 status=200 attempt=2
+2026-12-19 09:40:37,627 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_2.json items=20
+2026-12-19 09:40:37,629 | INFO | extract | REQUEST date=2026-11-06 page=3 status=200 attempt=1
+2026-12-19 09:40:37,629 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_3.json items=20
+2026-12-19 09:40:37,631 | INFO | extract | REQUEST date=2026-11-06 page=4 status=200 attempt=1
+2026-12-19 09:40:37,631 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_4.json items=20
+2026-12-19 09:40:37,632 | INFO | extract | REQUEST date=2026-11-06 page=5 status=200 attempt=1
+2026-12-19 09:40:37,632 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_5.json items=20
+2026-12-19 09:40:37,633 | INFO | extract | REQUEST date=2026-11-06 page=6 status=429 attempt=1
+2026-12-19 09:40:37,633 | WARNING | extract | RETRY status=429 date=2026-11-06 page=6 delay=2.00
+2026-12-19 09:40:39,636 | INFO | extract | REQUEST date=2026-11-06 page=6 status=200 attempt=2
+2026-12-19 09:40:39,636 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_6.json items=20
+2026-12-19 09:40:39,638 | INFO | extract | REQUEST date=2026-11-06 page=7 status=200 attempt=1
+2026-12-19 09:40:39,638 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_7.json items=20
+2026-12-19 09:40:39,639 | INFO | extract | REQUEST date=2026-11-06 page=8 status=503 attempt=1
+2026-12-19 09:40:39,639 | WARNING | extract | RETRY status=503 date=2026-11-06 page=8 delay=1.18
+2026-12-19 09:40:40,819 | INFO | extract | REQUEST date=2026-11-06 page=8 status=200 attempt=2
+2026-12-19 09:40:40,820 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-06/page_8.json items=4
+2026-12-19 09:40:40,820 | INFO | extract | EXTRACT_DONE date=2026-11-06 pages=8 items=144
+2026-12-19 09:40:41,452 | INFO | extract | REQUEST date=2026-11-07 page=1 status=429 attempt=1
+2026-12-19 09:40:41,452 | WARNING | extract | RETRY status=429 date=2026-11-07 page=1 delay=2.00
+2026-12-19 09:40:43,455 | INFO | extract | REQUEST date=2026-11-07 page=1 status=200 attempt=2
+2026-12-19 09:40:43,456 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_1.json items=20
+2026-12-19 09:40:43,457 | INFO | extract | REQUEST date=2026-11-07 page=2 status=200 attempt=1
+2026-12-19 09:40:43,457 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_2.json items=20
+2026-12-19 09:40:43,459 | INFO | extract | REQUEST date=2026-11-07 page=3 status=200 attempt=1
+2026-12-19 09:40:43,459 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_3.json items=20
+2026-12-19 09:40:43,460 | INFO | extract | REQUEST date=2026-11-07 page=4 status=503 attempt=1
+2026-12-19 09:40:43,460 | WARNING | extract | RETRY status=503 date=2026-11-07 page=4 delay=1.26
+2026-12-19 09:40:44,723 | INFO | extract | REQUEST date=2026-11-07 page=4 status=200 attempt=2
+2026-12-19 09:40:44,723 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_4.json items=20
+2026-12-19 09:40:44,725 | INFO | extract | REQUEST date=2026-11-07 page=5 status=200 attempt=1
+2026-12-19 09:40:44,725 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_5.json items=20
+2026-12-19 09:40:44,726 | INFO | extract | REQUEST date=2026-11-07 page=6 status=503 attempt=1
+2026-12-19 09:40:44,726 | WARNING | extract | RETRY status=503 date=2026-11-07 page=6 delay=1.34
+2026-12-19 09:40:46,069 | INFO | extract | REQUEST date=2026-11-07 page=6 status=200 attempt=2
+2026-12-19 09:40:46,070 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_6.json items=20
+2026-12-19 09:40:46,071 | INFO | extract | REQUEST date=2026-11-07 page=7 status=200 attempt=1
+2026-12-19 09:40:46,072 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_7.json items=20
+2026-12-19 09:40:46,073 | INFO | extract | REQUEST date=2026-11-07 page=8 status=200 attempt=1
+2026-12-19 09:40:46,073 | INFO | extract | BRONZE_SAVED file=bronze/2026-11-07/page_8.json items=4
+2026-12-19 09:40:46,073 | INFO | extract | EXTRACT_DONE date=2026-11-07 pages=8 items=144
